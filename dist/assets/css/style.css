@@ -1,6 +1,6 @@
 /*!
   * Hello World v1.0.0 (https://github.com/ivan8i/hello-world)
-  * Copyright 2013-2024 Ivan Yew / GongKia
+  * Copyright 2013-2026 Ivan Yew / GongKia
   * Licensed under MIT (https://github.com/ivan8i/hello-world/blob/master/LICENSE)
   */
 body {
@@ -41,8 +41,7 @@ body {
   padding-bottom: 0;
   border: 1px solid rgba(255, 255, 255, 0.25);
   background-color: rgba(255, 255, 255, 0.15);
-  -webkit-backdrop-filter: blur(0.35rem);
-          backdrop-filter: blur(0.35rem);
+  backdrop-filter: blur(0.35rem);
   right: 0;
   left: auto;
   border-radius: 0.75rem;

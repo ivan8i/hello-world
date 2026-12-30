@@ -1,6 +1,6 @@
 /*!
   * Hello World v1.0.0 (https://github.com/ivan8i/hello-world)
-  * Copyright 2013-2024 Ivan Yew / GongKia
+  * Copyright 2013-2026 Ivan Yew / GongKia
   * Licensed under MIT (https://github.com/ivan8i/hello-world/blob/master/LICENSE)
   */
 /*!
